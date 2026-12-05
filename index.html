@@ -89,7 +89,7 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:16px
   <h1>🧠 Learning Companion</h1>
   <div><button class="btn ghost" id="keyBtn">🔑 API key</button> <button class="btn ghost" id="fresh">🔄 Fresh run</button></div>
 </header>
-<div id="keybox"><input id="key" type="password" placeholder="AQ.Ab8RN6Kgsfcq7uhoUmsbGr_0XlEM1animlIllan4aEULSlqyLw" autocomplete="off"><button class="btn" id="saveKey">Save</button></div>
+<div id="keybox"><input id="key" type="password" placeholder="Paste your Gemini API key" autocomplete="off"><button class="btn" id="saveKey">Save</button></div>
 
 <div class="chips">
   <span class="chip" id="cTurn">🗣️ Turn 0 of 3</span>
@@ -121,7 +121,7 @@ textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:16px
 
 <script>
 const MODEL='gemini-flash-latest';
-const API_KEY=''; // paste your Gemini key between the quotes, then restrict it to your site
+const API_KEY='AQ.Ab8RN6Kgsfcq7uhoUmsbGr_0XlEM1animlIllan4aEULSlqyLw'; // paste your Gemini key between the quotes, then restrict it to your site
 const ARR=[3,8,12,17,23,31,38,42,56];
 const REF=[{low:0,high:8,mid:4},{low:5,high:8,mid:6},{low:5,high:5,mid:5}];
 const $=id=>document.getElementById(id);
